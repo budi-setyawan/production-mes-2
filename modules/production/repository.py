@@ -1,0 +1,3 @@
+class Repository:
+    # CRUD
+    pass
